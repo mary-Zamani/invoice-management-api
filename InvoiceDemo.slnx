@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="InvoiceDemo.Tests/InvoiceDemo.Tests.csproj" />
+  <Project Path="InvoiceDemo/InvoiceDemo.csproj" />
+</Solution>
